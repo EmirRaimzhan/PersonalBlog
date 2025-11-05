@@ -1,0 +1,139 @@
+section > h2 {
+    text-align: center;
+    color:  rgb(235, 235, 235);
+    background-color: #FAA533;
+}
+
+p::first-letter {
+    display: inline-block;
+    color: #DC143C;
+    font-size: 1.35em;
+    text-decoration: underline;
+}
+
+body {
+    background-color: #EF7722;
+}
+
+#imgone {
+    border-radius: 30px;
+    border: 15px yellow ridge;
+    padding: 25px;
+}
+
+#imgtwo {
+    border-radius: 30px;
+    border: 15px yellow ridge;
+    padding: 25px;
+}
+
+#imgthree {
+    border-radius: 30px;
+    border: 15px yellow ridge;
+    padding: 25px;
+}
+
+#imgfour {
+    border-radius: 30px;
+    border: 15px yellow ridge;
+    padding: 25px;
+}
+
+#imgfive {
+    border-radius: 30px;
+    border: 15px yellow ridge;
+    padding: 25px;
+}
+
+#imgsix {
+    border-radius: 30px;
+    border: 15px yellow ridge;
+    padding: 25px;
+}
+
+
+* {
+    font-family: cursive, lobster;
+}
+
+a {
+    margin: 10px;
+}
+
+.food:nth-child(odd) {
+    background-color: #BF092F;
+}
+
+.food:hover:nth-child(odd) {
+    background-color: rgb(23, 72, 106);
+    transition-duration: 2s;
+}
+
+p {
+    color: #0046FF;
+    font-size: 21px;
+}
+
+.more {
+    color: #B9375D;
+}
+
+#footer-htwo {
+    text-align: center;
+    color:  rgb(235, 235, 235);
+    background-color: #FAA533;
+}
+
+#imgbakery {
+    border-radius: 15px;
+    width: 200px;
+}
+
+#imgseven {
+    border-radius: 15px;
+    width: 200px;
+}
+
+#imgeight {
+    border-radius: 15px;
+    width: 200px;
+}
+
+#imgnine {
+    border-radius: 15px;
+    width: 200px;
+}
+
+#imgten {
+    border-radius: 15px;
+    width: 200px;
+}
+
+#imgeleven {
+    border-radius: 15px;
+    width: 200px;
+}
+
+#section-relative {
+    position: relative;
+    left: 30px;
+}
+
+#section-absolute {
+    left: 10px;
+    bottom: 5px;
+}
+
+.Arrowup {
+    border-radius: 150px;
+    box-sizing: border-box;
+}
+
+#Projects-section {
+    text-align: center;
+}
+
+.button {
+    display: flex;
+    justify-content: flex-end;
+}
